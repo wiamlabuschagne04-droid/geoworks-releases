@@ -1,9 +1,9 @@
 {
-  "version": "0.13.0",
-  "url": "https://github.com/wiamlabuschagne04-droid/geoworks-releases/releases/download/v0.13.0/GeoWorks-0.13.0.zip",
-  "sha256": "dcad435794038d3d101c2660a85a5a07c7d77051e09fd6f511f70056fbeabf1d",
-  "size": 146385917,
-  "published": "2026-11-16",
-  "notes": "More room for the drawing: it is about a quarter larger and the tools beside it use the whole column. New Boundary tab: from the diagram to the beacons. A road builds on an alignment you designed. Updates install when you close GeoWorks. Training has five more lessons (13 in all). Costing moved to the Volumes tab. A new job starts clean, and a rare crash while working or on closing is fixed. Land levelling and machine guidance are set aside for now.",
+  "version": "0.14.0",
+  "url": "https://github.com/wiamlabuschagne04-droid/geoworks-releases/releases/download/v0.14.0/GeoWorks-0.14.0.zip",
+  "sha256": "6d42ae72e3d00536b9504bd507e624f51c713525e5ec34a6b411789461d96439",
+  "size": 147889478,
+  "published": "2026-12-03",
+  "notes": "Start a job by what you deliver: Topo plan, Volumes or Set out, each with its steps and a sample job to try. The plan the client receives: a plan sheet (PDF) at true scale with heights and your firm's details. Volumes: tonnes per stockpile and what changed since the last survey. Set out: pegs show on the drawing as they are generated, and the stake-out report has a plan of the points. From a scan: the walls of a building drawn as a floor plan in one go, and scan points you pick, or a grid of them, become survey points. The checks panel tucks away, and there is one row under the drawing instead of two.",
   "min_version": ""
 }
