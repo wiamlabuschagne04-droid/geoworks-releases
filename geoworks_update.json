@@ -1,9 +1,9 @@
 {
-  "version": "0.14.0",
-  "url": "https://github.com/wiamlabuschagne04-droid/geoworks-releases/releases/download/v0.14.0/GeoWorks-0.14.0.zip",
-  "sha256": "6d42ae72e3d00536b9504bd507e624f51c713525e5ec34a6b411789461d96439",
-  "size": 147889478,
-  "published": "2026-12-03",
-  "notes": "Start a job by what you deliver: Topo plan, Volumes or Set out, each with its steps and a sample job to try. The plan the client receives: a plan sheet (PDF) at true scale with heights and your firm's details. Volumes: tonnes per stockpile and what changed since the last survey. Set out: pegs show on the drawing as they are generated, and the stake-out report has a plan of the points. From a scan: the walls of a building drawn as a floor plan in one go, and scan points you pick, or a grid of them, become survey points. The checks panel tucks away, and there is one row under the drawing instead of two.",
+  "version": "0.14.1",
+  "url": "https://github.com/wiamlabuschagne04-droid/geoworks-releases/releases/download/v0.14.1/GeoWorks-0.14.1.zip",
+  "sha256": "1ab0cd264b9dcd960f8a706ba0e2547248969ab8ce96e8e1ed716a00f3de0eee",
+  "size": 148891368,
+  "published": "2026-12-23",
+  "notes": "The whole network as one adjustment: Survey > Network takes the traverse, the GNSS baselines and the level runs together, tests each observation against the others and names the one that does not fit. Site calibration now works on the job: it pairs the control with what the rover measured, finds a control point measured wrong, moves the data set onto the control and saves the calibration as a file. A survey report (PDF) the client can read. Also: undo for the job's points, data sets in the Project tree, a DWG tile on Deliver, and the scan under the drawing with a snap to its points.",
   "min_version": ""
 }
